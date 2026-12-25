@@ -1,0 +1,14 @@
+name: Google Photos
+strategy: static
+serverless_language: node
+custom_fields:
+  - keyname: author_bio
+    name: About This Plugin
+    field_type: author_bio
+    description: A photo from a shared Google Photos album, toned and dithered for e-ink.
+    category: images,life
+    github_url: https://github.com/simondoescode/lara-studio-plugins
+  - keyname: album_url
+    name: Google Photos album URL
+    field_type: string
+    help_text: Enter the sharing link for your Google Photos album.

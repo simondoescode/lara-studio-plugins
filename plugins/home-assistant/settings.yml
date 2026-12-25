@@ -1,0 +1,22 @@
+name: Home Assistant
+strategy: static
+serverless_language: node
+custom_fields:
+  - keyname: author_bio
+    name: About This Plugin
+    field_type: author_bio
+    description: Sensor readings you choose from Home Assistant, in a grid that adapts to every layout.
+    category: environment,life
+    github_url: https://github.com/simondoescode/lara-studio-plugins
+  - keyname: home_assistant_url
+    name: Home Assistant URL
+    field_type: string
+    help_text: Enter the local Home Assistant address, including the port if needed.
+  - keyname: home_assistant_token
+    name: Home Assistant access token
+    field_type: password
+    help_text: Create a Long-Lived Access Token in your Home Assistant profile.
+  - keyname: home_assistant_entities
+    name: Entity IDs
+    field_type: text
+    help_text: Enter entity IDs in display order, one per line. Add " | Display label" after an ID to rename it.

@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "path": "plugins/family-calendar",
+      "name": "family-calendar",
+      "title": "Family Calendar",
+      "description": "Today's events, an hourly forecast and what is coming up, from a Google Calendar iCal feed and Open-Meteo.",
+      "categories": [
+        "calendar",
+        "life"
+      ],
+      "author": "simondoescode",
+      "icon": "plugins/family-calendar/icon.svg",
+      "thumbnail": "plugins/family-calendar/thumbnail.png",
+      "layouts": [
+        "full"
+      ],
+      "samples": 2,
+      "files": [
+        {
+          "path": "plugins/family-calendar/full.blade.php",
+          "name": "full.blade.php",
+          "size": 25626
+        },
+        {
+          "path": "plugins/family-calendar/settings.yml",
+          "name": "settings.yml",
+          "size": 800
+        },
+        {
+          "path": "plugins/family-calendar/fixtures/busy-week.json",
+          "name": "fixtures/busy-week.json",
+          "size": 7581
+        },
+        {
+          "path": "plugins/family-calendar/fixtures/empty-week.json",
+          "name": "fixtures/empty-week.json",
+          "size": 3219
+        },
+        {
+          "path": "plugins/family-calendar/icon.svg",
+          "name": "icon.svg",
+          "size": 555
+        },
+        {
+          "path": "plugins/family-calendar/thumbnail.png",
+          "name": "thumbnail.png",
+          "size": 9055
+        }
+      ]
+    },
+    {
+      "path": "plugins/google-photos",
+      "name": "google-photos",
+      "title": "Google Photos",
+      "description": "A photo from a shared Google Photos album, toned and dithered for e-ink.",
+      "categories": [
+        "images",
+        "life"
+      ],
+      "author": "simondoescode",
+      "icon": "plugins/google-photos/icon.svg",
+      "thumbnail": "plugins/google-photos/thumbnail.png",
+      "layouts": [
+        "full"
+      ],
+      "samples": 2,
+      "files": [
+        {
+          "path": "plugins/google-photos/full.blade.php",
+          "name": "full.blade.php",
+          "size": 1974
+        },
+        {
+          "path": "plugins/google-photos/transform.js",
+          "name": "transform.js",
+          "size": 1005
+        },
+        {
+          "path": "plugins/google-photos/settings.yml",
+          "name": "settings.yml",
+          "size": 490
+        },
+        {
+          "path": "plugins/google-photos/fixtures/empty-album.json",
+          "name": "fixtures/empty-album.json",
+          "size": 26
+        },
+        {
+          "path": "plugins/google-photos/fixtures/sample-photo.json",
+          "name": "fixtures/sample-photo.json",
+          "size": 106
+        },
+        {
+          "path": "plugins/google-photos/icon.svg",
+          "name": "icon.svg",
+          "size": 417
+        },
+        {
+          "path": "plugins/google-photos/thumbnail.png",
+          "name": "thumbnail.png",
+          "size": 46358
+        }
+      ]
+    },
+    {
+      "path": "plugins/home-assistant",
+      "name": "home-assistant",
+      "title": "Home Assistant",
+      "description": "Sensor readings you choose from Home Assistant, in a grid that adapts to every layout.",
+      "categories": [
+        "environment",
+        "life"
+      ],
+      "author": "simondoescode",
+      "icon": "plugins/home-assistant/icon.svg",
+      "thumbnail": "plugins/home-assistant/thumbnail.png",
+      "layouts": [
+        "full"
+      ],
+      "samples": 2,
+      "files": [
+        {
+          "path": "plugins/home-assistant/full.blade.php",
+          "name": "full.blade.php",
+          "size": 7084
+        },
+        {
+          "path": "plugins/home-assistant/transform.js",
+          "name": "transform.js",
+          "size": 2068
+        },
+        {
+          "path": "plugins/home-assistant/settings.yml",
+          "name": "settings.yml",
+          "size": 900
+        },
+        {
+          "path": "plugins/home-assistant/fixtures/room-readings.json",
+          "name": "fixtures/room-readings.json",
+          "size": 282
+        },
+        {
+          "path": "plugins/home-assistant/fixtures/whole-home.json",
+          "name": "fixtures/whole-home.json",
+          "size": 973
+        },
+        {
+          "path": "plugins/home-assistant/icon.svg",
+          "name": "icon.svg",
+          "size": 446
+        },
+        {
+          "path": "plugins/home-assistant/thumbnail.png",
+          "name": "thumbnail.png",
+          "size": 7679
+        }
+      ]
+    }
+  ]
+}

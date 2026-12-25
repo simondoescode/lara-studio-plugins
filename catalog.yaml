@@ -1,0 +1,66 @@
+simondoescode-family-calendar:
+  name: Family Calendar
+  trmnlp:
+    repo: https://github.com/simondoescode/lara-studio-plugins
+    zip_url: https://github.com/simondoescode/lara-studio-plugins/archive/refs/heads/main.zip
+    zip_entry_path: lara-studio-plugins-main/plugins/family-calendar
+    version: main
+  logo_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/family-calendar/icon.svg
+  screenshot_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/family-calendar/thumbnail.png
+  license: GPL-3.0
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: null
+      renderer: null
+  author:
+    name: simondoescode
+    github: simondoescode
+  author_bio:
+    description: Today's events, an hourly forecast and what is coming up, from a Google Calendar iCal feed and Open-Meteo.
+    category: calendar,life
+simondoescode-google-photos:
+  name: Google Photos
+  trmnlp:
+    repo: https://github.com/simondoescode/lara-studio-plugins
+    zip_url: https://github.com/simondoescode/lara-studio-plugins/archive/refs/heads/main.zip
+    zip_entry_path: lara-studio-plugins-main/plugins/google-photos
+    version: main
+  logo_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/google-photos/icon.svg
+  screenshot_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/google-photos/thumbnail.png
+  license: GPL-3.0
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: null
+      renderer: null
+  author:
+    name: simondoescode
+    github: simondoescode
+  author_bio:
+    description: A photo from a shared Google Photos album, toned and dithered for e-ink.
+    category: images,life
+simondoescode-home-assistant:
+  name: Home Assistant
+  trmnlp:
+    repo: https://github.com/simondoescode/lara-studio-plugins
+    zip_url: https://github.com/simondoescode/lara-studio-plugins/archive/refs/heads/main.zip
+    zip_entry_path: lara-studio-plugins-main/plugins/home-assistant
+    version: main
+  logo_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/home-assistant/icon.svg
+  screenshot_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/home-assistant/thumbnail.png
+  license: GPL-3.0
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: null
+      renderer: null
+  author:
+    name: simondoescode
+    github: simondoescode
+  author_bio:
+    description: Sensor readings you choose from Home Assistant, in a grid that adapts to every layout.
+    category: environment,life

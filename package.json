@@ -1,0 +1,13 @@
+{
+  "name": "lara-studio-plugins",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "check": "node scripts/build-index.mjs --check",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "dependencies": {
+    "yaml": "2.8.1"
+  }
+}
