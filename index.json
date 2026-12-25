@@ -83,14 +83,14 @@
           "size": 490
         },
         {
-          "path": "plugins/google-photos/fixtures/empty-album.json",
-          "name": "fixtures/empty-album.json",
-          "size": 26
-        },
-        {
           "path": "plugins/google-photos/fixtures/sample-photo.json",
           "name": "fixtures/sample-photo.json",
           "size": 106
+        },
+        {
+          "path": "plugins/google-photos/fixtures/without-photo.json",
+          "name": "fixtures/without-photo.json",
+          "size": 26
         },
         {
           "path": "plugins/google-photos/icon.svg",
