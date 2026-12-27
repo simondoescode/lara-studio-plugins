@@ -7,6 +7,8 @@ E-ink plugins that [Lara Studio](https://simondoescode.github.io/lara-studio/) s
 | <img src="plugins/family-calendar/thumbnail.png" alt="Family Calendar on an e-ink display" width="280"> | **Family Calendar**<br>Today's events, an hourly forecast and what is coming up. | [Open in Lara Studio](https://simondoescode.github.io/lara-studio/?repo=simondoescode/lara-studio-plugins/plugins/family-calendar) · [Setup](#family-calendar) |
 | <img src="plugins/google-photos/thumbnail.png" alt="A mountain photograph on an e-ink display" width="280"> | **Google Photos**<br>A photo from a shared album, toned and dithered. | [Open in Lara Studio](https://simondoescode.github.io/lara-studio/?repo=simondoescode/lara-studio-plugins/plugins/google-photos) · [Setup](#google-photos) |
 | <img src="plugins/home-assistant/thumbnail.png" alt="Home Assistant readings on an e-ink display" width="280"> | **Home Assistant**<br>The sensor readings you choose, in a grid. | [Open in Lara Studio](https://simondoescode.github.io/lara-studio/?repo=simondoescode/lara-studio-plugins/plugins/home-assistant) · [Setup](#home-assistant) |
+| <img src="plugins/daily-brief/thumbnail.png" alt="A daily agenda on an e-ink display" width="280"> | **Daily Brief**<br>A daily agenda with a summary. An example to learn from. | [Open in Lara Studio](https://simondoescode.github.io/lara-studio/?repo=simondoescode/lara-studio-plugins/plugins/daily-brief) · [About](#examples-to-learn-from) |
+| <img src="plugins/energy-dashboard/thumbnail.png" alt="An energy use chart on an e-ink display" width="280"> | **Energy Dashboard**<br>A week of energy use as a bar chart. An example to learn from. | [Open in Lara Studio](https://simondoescode.github.io/lara-studio/?repo=simondoescode/lara-studio-plugins/plugins/energy-dashboard) · [About](#examples-to-learn-from) |
 
 ## Add your plugin
 
@@ -58,6 +60,10 @@ CATALOG_URL=https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/
 ```
 
 This replaces the community catalogue until you remove the setting. LaraPaper shows a plugin's icon only when it is installed from a catalogue; a plugin imported from a ZIP gets the standard puzzle piece.
+
+## Examples to learn from
+
+Daily Brief and Energy Dashboard use made-up sample data and need no setup or accounts. Daily Brief shows shared styles, arrays, empty states and a layout that adapts to its size. Energy Dashboard shows nested metrics, a bar chart and missing data.
 
 ## Setup
 
