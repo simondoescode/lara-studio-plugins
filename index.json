@@ -2,6 +2,114 @@
   "version": 1,
   "plugins": [
     {
+      "path": "plugins/daily-brief",
+      "name": "daily-brief",
+      "title": "Daily Brief",
+      "description": "A daily agenda with a summary, made to learn from. Sample data only, no setup.",
+      "categories": [
+        "calendar",
+        "life"
+      ],
+      "author": "simondoescode",
+      "icon": "plugins/daily-brief/icon.svg",
+      "thumbnail": "plugins/daily-brief/thumbnail.png",
+      "layouts": [
+        "full"
+      ],
+      "samples": 2,
+      "files": [
+        {
+          "path": "plugins/daily-brief/full.blade.php",
+          "name": "full.blade.php",
+          "size": 742
+        },
+        {
+          "path": "plugins/daily-brief/shared.blade.php",
+          "name": "shared.blade.php",
+          "size": 670
+        },
+        {
+          "path": "plugins/daily-brief/settings.yml",
+          "name": "settings.yml",
+          "size": 322
+        },
+        {
+          "path": "plugins/daily-brief/fixtures/busy.json",
+          "name": "fixtures/busy.json",
+          "size": 388
+        },
+        {
+          "path": "plugins/daily-brief/fixtures/empty.json",
+          "name": "fixtures/empty.json",
+          "size": 65
+        },
+        {
+          "path": "plugins/daily-brief/icon.svg",
+          "name": "icon.svg",
+          "size": 473
+        },
+        {
+          "path": "plugins/daily-brief/thumbnail.png",
+          "name": "thumbnail.png",
+          "size": 2731
+        }
+      ]
+    },
+    {
+      "path": "plugins/energy-dashboard",
+      "name": "energy-dashboard",
+      "title": "Energy Dashboard",
+      "description": "A week of energy use as a bar chart, made to learn from. Sample data only, no setup.",
+      "categories": [
+        "environment",
+        "life"
+      ],
+      "author": "simondoescode",
+      "icon": "plugins/energy-dashboard/icon.svg",
+      "thumbnail": "plugins/energy-dashboard/thumbnail.png",
+      "layouts": [
+        "full"
+      ],
+      "samples": 2,
+      "files": [
+        {
+          "path": "plugins/energy-dashboard/full.blade.php",
+          "name": "full.blade.php",
+          "size": 1119
+        },
+        {
+          "path": "plugins/energy-dashboard/shared.blade.php",
+          "name": "shared.blade.php",
+          "size": 703
+        },
+        {
+          "path": "plugins/energy-dashboard/settings.yml",
+          "name": "settings.yml",
+          "size": 336
+        },
+        {
+          "path": "plugins/energy-dashboard/fixtures/normal.json",
+          "name": "fixtures/normal.json",
+          "size": 433
+        },
+        {
+          "path": "plugins/energy-dashboard/fixtures/some-missing.json",
+          "name": "fixtures/some-missing.json",
+          "size": 69
+        },
+        {
+          "path": "plugins/energy-dashboard/icon.svg",
+          "name": "icon.svg",
+          "size": 432
+        },
+        {
+          "path": "plugins/energy-dashboard/thumbnail.png",
+          "name": "thumbnail.png",
+          "size": 3174
+        }
+      ]
+    },
+    {
       "path": "plugins/family-calendar",
       "name": "family-calendar",
       "title": "Family Calendar",

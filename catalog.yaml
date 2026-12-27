@@ -1,3 +1,47 @@
+simondoescode-daily-brief:
+  name: Daily Brief
+  trmnlp:
+    repo: https://github.com/simondoescode/lara-studio-plugins
+    zip_url: https://github.com/simondoescode/lara-studio-plugins/archive/refs/heads/main.zip
+    zip_entry_path: lara-studio-plugins-main/plugins/daily-brief
+    version: main
+  logo_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/daily-brief/icon.svg
+  screenshot_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/daily-brief/thumbnail.png
+  license: GPL-3.0
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: null
+      renderer: null
+  author:
+    name: simondoescode
+    github: simondoescode
+  author_bio:
+    description: A daily agenda with a summary, made to learn from. Sample data only, no setup.
+    category: calendar,life
+simondoescode-energy-dashboard:
+  name: Energy Dashboard
+  trmnlp:
+    repo: https://github.com/simondoescode/lara-studio-plugins
+    zip_url: https://github.com/simondoescode/lara-studio-plugins/archive/refs/heads/main.zip
+    zip_entry_path: lara-studio-plugins-main/plugins/energy-dashboard
+    version: main
+  logo_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/energy-dashboard/icon.svg
+  screenshot_url: https://raw.githubusercontent.com/simondoescode/lara-studio-plugins/main/plugins/energy-dashboard/thumbnail.png
+  license: GPL-3.0
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: null
+      renderer: null
+  author:
+    name: simondoescode
+    github: simondoescode
+  author_bio:
+    description: A week of energy use as a bar chart, made to learn from. Sample data only, no setup.
+    category: environment,life
 simondoescode-family-calendar:
   name: Family Calendar
   trmnlp:
